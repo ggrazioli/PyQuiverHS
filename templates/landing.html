@@ -55,6 +55,16 @@
             background: #f0f0f0;
             transform: scale(1.05);
         }
+
+        .paper-link {
+            color: white;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        .paper-link:hover {
+            opacity: 0.8;
+        }
     </style>
 </head>
 
@@ -68,8 +78,16 @@
     <div class="tagline">
         Isotope effect calculations with separable<br>
         Bigeleisen–Mayer, enthalpic, and entropic contributions.
+        <br>
     </div>
 
+    You can learn more about PyQuiverHS in the
+        <a href="https://doi.org/10.1002/poc.70099" class="paper-link" target="_blank" rel="noopener noreferrer">
+            Journal of Physical Organic Chemistry,
+        </a>
+        or click 'Enter' below to create a free account and get started!
+        <br>
+        <br>
     <a href="{{ url_for('auth.login') }}" class="enter-btn">
         Enter
     </a>
