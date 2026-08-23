@@ -52,9 +52,9 @@ https://github.com/ekwan/pyquiver
 
 ## HOW TO CITE
 
-If you use PyQuiverHS in your research, please cite the associated publication. GitHub provides citation information for this software in multiple formats via the "Cite this repository" button near the top of the repository page.
+If you use PyQuiverHS in your research, please cite the associated publication. GitHub provides citation information for this software in multiple formats via the "Cite this repository" button near the top of the repository page.  Citation information is also given on the citation page on the PyQuiverHS website: https://www.isotope-effects.com/citation 
 
-A manuscript introducing PyQuiverHS is currently under peer review. It is titled:
+A manuscript introducing PyQuiverHS has been published in the Journal of Physical Organic Chemistry:
 
 “PyQuiverHS: A Web Tool for Computing Isotope Effects”
 
@@ -62,9 +62,8 @@ By: Gianmarc Grazioli<sup>1</sup>, Andrew Ly<sup>1</sup>, Dianoosh Sabetnejad<su
 1. Department of Chemistry, San José State University, San Jose, CA (USA)
 2. Department of Chemistry, Pomona College, Claremont, CA (USA)
 
-A citable preprint of our paper with a doi is available via ChemRxiv here:
-PyQuiverHS: A Web Tool for Computing Isotope Effects
-https://chemrxiv.org/doi/full/10.26434/chemrxiv.15004570/v1 
+The paper is freely downloadable here:
+https://doi.org/10.1002/poc.70099
 
 ## LICENSE
 PyQuiverHS is licensed under the Apache License 2.0. See the LICENSE file for details.
