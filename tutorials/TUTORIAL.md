@@ -7,7 +7,7 @@ PyQuiverHS is an open-source web-based application to calculate Kinetic Isotope 
 Shown above is the main menu for PyQuiverHS.
 
 ## FEATURES
-- Automatically read frequencies from [`Gaussian`](https://gaussian.com/) output files.
+- Automatically read frequencies from <a href="https://gaussian.com/" target="_blank" rel="noopener noreferrer"><code>Gaussian</code></a> output files.
 - Ability to view the molecules from the generated Gaussian files.
 - Two separate methods for computing the isotope effects:
     - Thermodynamic enthalpy-entropy approach (H-S)
